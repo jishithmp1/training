@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    display: flex;
+    gap: 10px;
+}
+.box {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    background-color: purple;
+    transition: all 0.4s ease;
+}
+.box:hover {
+    transform: scale(1.2);
+}
+
